@@ -50,5 +50,18 @@
     "post": "https://t.me/slowtour/2626",
     "photo": "assets/photos/tour-kursumlija.jpg",
     "photoAlt": "Заснеженные еловые склоны и горы вокруг термального курорта"
+  },
+  {
+    "slug": "sremski-karlovci",
+    "title": "Сремски-Карловцы, Сербия",
+    "dates": "19 декабря · 2,5 — 3 часа",
+    "endsOn": "2026-12-19",
+    "price": "5300 RSD",
+    "summary": "Мастер-класс у Катицы, чьи куглофы не раз побеждали на карловацком фестивале: печём старинный специалитет Воеводины и увозим домой свой кекс.",
+    "status": "open",
+    "statusLabel": "Идёт запись",
+    "post": "https://t.me/slowtour/2680",
+    "photo": "assets/photos/tour-sremski-karlovci.jpg",
+    "photoAlt": "Расписные керамические формы для куглофа на накрытом столе"
   }
 ]
